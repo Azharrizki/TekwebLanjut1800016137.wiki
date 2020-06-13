@@ -1,5 +1,4 @@
-## Muhammad azhar rizki
-## 1800016137
+## Muhammad azhar rizki 1800016137
 ## Prak Tekweb Lanjut D
 ## Kelas Teori B
 
