@@ -11,9 +11,9 @@
 4. lalu pada file biodata.php masukan kode berikut
 ![image](https://user-images.githubusercontent.com/58629176/84568507-1ebd7600-adaa-11ea-82dc-3d2a6aa94780.png)
 5. hasil running file latihan1.html dan biodata.php : 
-input data
+* input data
 ![image](https://user-images.githubusercontent.com/58629176/84568551-562c2280-adaa-11ea-9b7e-e51234263e61.png)
-output
+* output
 ![image](https://user-images.githubusercontent.com/58629176/84568554-60e6b780-adaa-11ea-82a1-49fa59268c49.png)
 6. lalu pada file latihan2.hmtl masukan code berikut
 ![image](https://user-images.githubusercontent.com/58629176/84568623-d5215b00-adaa-11ea-9250-e0c9d6a50684.png)
