@@ -22,7 +22,7 @@ output
 ![image](https://user-images.githubusercontent.com/58629176/84568641-013cdc00-adab-11ea-8e45-10a0e2e48a27.png)
 ![image](https://user-images.githubusercontent.com/58629176/84568644-0a2dad80-adab-11ea-8aa6-542dae6d9266.png)
 8. hasil running latihan2.html dan mhs.php :
-input
+* input
 ![image](https://user-images.githubusercontent.com/58629176/84568689-4f51df80-adab-11ea-952a-3847e3ec3d31.png)
-output
+* output
 ![image](https://user-images.githubusercontent.com/58629176/84568690-5842b100-adab-11ea-889a-d9f7faa1d668.png)
